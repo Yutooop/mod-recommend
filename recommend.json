@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "updated": "2026-11-08T19:00:21Z",
+  "curator": "Jules",
+  "picks": [
+    {
+      "type": "tv",
+      "tmdb_id": 319800,
+      "title": "NCIS: New York"
+    },
+    {
+      "type": "tv",
+      "tmdb_id": 125988,
+      "title": "Silo"
+    },
+    {
+      "type": "movie",
+      "tmdb_id": 1148365,
+      "title": "Matchbox the Movie"
+    },
+    {
+      "type": "movie",
+      "tmdb_id": 969681,
+      "title": "Spider-Man: Brand New Day"
+    },
+    {
+      "type": "movie",
+      "tmdb_id": 1153576,
+      "title": "Street Fighter"
+    }
+  ]
+}
