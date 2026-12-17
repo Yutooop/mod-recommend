@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-17T20:00:25Z",
+  "updated": "2026-12-17T20:01:25Z",
   "curator": "Jules",
   "picks": [
     {
@@ -47,31 +47,6 @@
       "type": "tv",
       "tmdb_id": 209962,
       "title": "Assassin's Creed"
-    },
-    {
-      "type": "tv",
-      "tmdb_id": 319800,
-      "title": "NCIS: New York"
-    },
-    {
-      "type": "tv",
-      "tmdb_id": 125988,
-      "title": "Silo"
-    },
-    {
-      "type": "movie",
-      "tmdb_id": 1148365,
-      "title": "Matchbox the Movie"
-    },
-    {
-      "type": "movie",
-      "tmdb_id": 969681,
-      "title": "Spider-Man: Brand New Day"
-    },
-    {
-      "type": "movie",
-      "tmdb_id": 1153576,
-      "title": "Street Fighter"
     }
   ]
 }
